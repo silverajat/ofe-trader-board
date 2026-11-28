@@ -34,5 +34,5 @@ physical arm key and E-stop gate every order.
 | `release/HAND_SOLDER.md` | through-hole parts to solder by hand |
 
 ## Status
-Rev A released, not yet built. Planned for rev B: eMMC, QSPI boot flash, wired Ethernet with
+Rev A boards assembled by JLCPCB and received (Nov 2026); bring-up is next. Planned for rev B: eMMC, QSPI boot flash, wired Ethernet with
 hardware timestamping, RTC.
